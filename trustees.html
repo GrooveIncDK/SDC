@@ -27,6 +27,7 @@
         --paper:#f2efe8;
         --ink:#14181a;
         --muted:#565f5c;
+        --alert:#d72638;
         --max:1180px;
       }
       .wrap{max-width:var(--max);margin:auto;padding:0 32px}
@@ -78,6 +79,10 @@
       .home-redesign .update-date{color:var(--muted); font-size:.8rem; font-family:"Lato",sans-serif}
       .home-redesign .update-title{font-weight:700; margin:0 0 3px; font-family:"Lato",sans-serif}
       .home-redesign .update-content{color:var(--muted); font-size:.9rem; margin:0; line-height:1.5; font-family:"Lato",sans-serif}
+      /* High-priority badge (red): a label only, not a link */
+      .home-redesign .priority-badge{display:inline-block; font-family:"Lato",sans-serif; font-weight:900; font-size:.65rem; letter-spacing:.08em; text-transform:uppercase; line-height:1; color:#fff; background:var(--alert); padding:5px 10px; border-radius:999px; white-space:nowrap}
+      .home-redesign .qtext .priority-badge{display:block; width:max-content; margin-bottom:8px}
+      .home-redesign .update-entry .update-content + .update-content{margin-top:8px}
       .home-redesign .updates-wrap{margin-top:34px; max-width:780px}
 
       .home-redesign .exec-section{background:#fff}
@@ -324,6 +329,7 @@
           <div class="qlist">
             <div class="qitem"><span class="qnum">01</span><span class="qtext">How long is the parallel-run window in Phase 6?</span></div>
             <div class="qitem"><span class="qnum">02</span><span class="qtext">Are more organisation groups needed now (other YFP regional subsidiaries), or only the four named?</span></div>
+            <div class="qitem"><span class="qnum">03</span><span class="qtext"><span class="priority-badge">High priority</span>How is mail kept safe for the people SDC supports? Mail users who do not sign in through the shared identity system rely on their own passwords, and the shared mail sign-in needs the strongest protection. The development team is investigating and testing safeguards. See the Update of 13 Dec 2026 in Revision History.</span></div>
           </div>
         </div>
       </section>
@@ -334,6 +340,12 @@
           <span class="section-label">Revision History</span>
           <h2>Kept here, never silently overwritten.</h2>
           <div class="updates-wrap">
+            <div class="update-entry">
+              <div class="update-meta"><span class="update-kind">Update</span><span class="update-date">13 Dec 2026</span><span class="priority-badge">High priority</span></div>
+              <p class="update-content">Mail security risk to the people SDC supports. The shared sign-in used to reach mailboxes on the new YFPCloud mail service, and the passwords of mail users who are not signed in through the shared identity system, are a cyber security risk to the users of the YFP platform in SDC's capacity-building work in the global south, including users in Africa.</p>
+              <p class="update-content"><strong>Why it matters.</strong> A single compromised credential could expose many users' mail at once. Users outside the shared identity system would rely on their own passwords alone, so a weak, reused or guessed password would let someone read or send mail as that person. For the people SDC supports, that means private correspondence exposed and mail sent in their name, and it puts at risk the trust of the communities SDC works with.</p>
+              <p class="update-content">The development team is investigating the risk and testing safeguards. Trustees are asked to read and understand this risk and how it is being dealt with. Details are available from the development team on request.</p>
+            </div>
             <div class="update-entry">
               <div class="update-meta"><span class="update-kind">Update</span><span class="update-date">24 Nov 2026</span></div>
               <p class="update-content">Status brought up to date for the permanent environment build; phases renumbered from six to seven to match the working plan.</p>
